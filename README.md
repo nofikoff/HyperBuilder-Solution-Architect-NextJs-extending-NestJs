@@ -1,10 +1,10 @@
 # Architectural Analysis: BFF Layer Evolution (Next.js → NestJS)
 
-> **Author:** Ruslan Novikov (Tech Lead / Solution Architect)
-> **Date:** December 18, 2025
-> **Project:** `hyper-builder`
-> **Status:** Analysis & Roadmap
-> **Objective:** Assess the feasibility and necessity of migrating the Backend-for-Frontend (BFF) layer from Next.js API Routes to NestJS.
+* **Author:** Ruslan Novikov (Tech Lead / Solution Architect)
+* **Date:** December 18, 2025
+* **Project:** `hyper-builder`
+* **Status:** Analysis & Roadmap
+* **Objective:** Assess the feasibility and necessity of migrating the Backend-for-Frontend (BFF) layer from Next.js API Routes to NestJS.
 
 ---
 
